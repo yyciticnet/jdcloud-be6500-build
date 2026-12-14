@@ -1,7 +1,7 @@
 # ============================================================================
 # 追加补丁 —— 复刻 VIKINGYFY OpenWRT-CI 全家桶固件后，在其配置末尾追加本文件
 # 基础包集合来自官方: Config/IPQ53XX.txt + Config/GENERAL.txt + Packages.sh + Settings.sh(Vantage)
-# 本补丁额外追加: OAF 上网行为管理 + IPTV + 去广告
+# 本补丁额外追加: OAF 上网行为管理 + IPTV + 去广告+ webdav + tailscale
 # ============================================================================
 
 # --- 上网行为管理 OAF (源码 destan19/OpenAppFilter, 由 ImmortalWrt feed 打包) ---
