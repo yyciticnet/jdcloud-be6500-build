@@ -11,8 +11,8 @@ permissions:
   contents: write
 
 env:
-  FANCH_REPO: https://github.com/fanchmwrt/fanchmwrt.git
-  FANCH_REF: fanchmwrt-25.12.6
+  FANCH_REPO: https://github.com/fanchmwrt/fanchmwrt-snapshot.git
+  FANCH_REF: fanchmwrt-26.11
   VIKING_REPO: https://github.com/VIKINGYFY/immortalwrt.git
   VIKING_REF: owrt
 
